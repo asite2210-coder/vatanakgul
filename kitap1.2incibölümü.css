@@ -1,0 +1,123 @@
+.menu
+{
+   float: left;
+    background-color: rgb(138, 43, 226);
+    height: 100px;
+    width: 125px;
+    line-height: 100px;
+    color: white;
+
+}
+.menu:hover
+{
+    background-color: rgb(110, 43, 200);
+    transition: 0.5s;
+}
+a
+{
+      text-decoration: none;
+      color: black;
+}
+.divarka
+{
+    background-color:blueviolet;
+    height: 100px; 
+    width: auto;
+
+    
+}
+.reklamresim
+{
+    height: 260px;
+    width: 320px;
+    margin-bottom: 30px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.reklamdiv
+{
+    float: left;
+    width: 350px;
+    height: 1670px;
+    background-color: rgb(36, 36, 36);
+    position: relative;
+
+}
+.reklamdivsag
+{
+    float: right;
+    width: 350px;
+    height: 1670px;
+    background-color: rgb(36, 36, 36);
+    position: relative;
+
+    
+}
+.reklamresim:hover
+{
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px rgb(100, 99, 99);
+}
+.reklamresimsag
+{
+    height: 260px;
+    width: 320px;
+    margin-bottom: 30px;
+    float: right;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.reklamresimsag:hover
+{
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px rgb(100, 99, 99);
+}
+
+
+
+
+
+.kitapbilgi
+{
+    border: 2px  rgb(36, 36, 36) solid;
+    height: 1620px;
+    width:950px ;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    background-color: rgb(36, 36, 36);
+    border-radius: 30px;
+}
+
+.konum{
+    text-align: center;
+    border-bottom: 2px rgb(179, 171, 171) solid; 
+    float: right;
+    width: 950px;
+    color: rgb(202, 202, 202);
+    margin-top:10px ;
+    
+ }
+ .yazitur
+ {
+     margin-bottom: -3px;
+ }
+ .sayfadiv
+{
+    height: 30px;
+    width: 30px;
+    border: 1px solid darkgray;
+    color: darkgray;
+    display: inline-block;
+   margin-top: 50px;
+    margin-left: 20px;;
+    margin-bottom: 30px;
+    line-height: 30px;
+    
+}
+.orta {
+    display: flex;
+    justify-content: center;
+}

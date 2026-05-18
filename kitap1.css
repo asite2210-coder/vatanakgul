@@ -1,0 +1,130 @@
+.menu
+{
+   float: left;
+    background-color: rgb(138, 43, 226);
+    height: 100px;
+    width: 125px;
+    line-height: 100px;
+    color: white;
+
+}
+.menu:hover
+{
+    background-color: rgb(110, 43, 200);
+    transition: 0.5s;
+}
+a
+{
+      text-decoration: none;
+      color: black;
+}
+.divarka
+{
+    background-color:blueviolet;
+    height: 100px; 
+    width: auto;
+
+    
+}
+.reklamresim
+{
+    height: 260px;
+    width: 320px;
+    margin-bottom: 30px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.reklamdiv
+{
+    float: left;
+    width: 350px;
+    height: 1020px;
+    background-color: rgb(36, 36, 36);
+    position: relative;
+
+}
+.reklamdivsag
+{
+    float: right;
+    width: 350px;
+    height: 1020px;
+    background-color: rgb(36, 36, 36);
+    position: relative;
+
+    
+}
+.reklamresim:hover
+{
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px rgb(100, 99, 99);
+}
+.reklamresimsag
+{
+    height: 260px;
+    width: 320px;
+    margin-bottom: 30px;
+    float: right;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.reklamresimsag:hover
+{
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px rgb(100, 99, 99);
+}
+
+
+
+
+
+
+
+
+
+.kitapbilgi
+{
+    border: 2px  rgb(36, 36, 36) solid;
+    height: 1000px;
+    width:950px ;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    background-color: rgb(36, 36, 36);
+    border-radius: 30px;
+}
+.bilgiresim
+{
+    height: 400px;
+    width: 300px;
+    float: left;
+    margin-left:20px ;
+    margin-top: 20px;
+    border-radius: 30px;
+}
+.konum{
+    text-align: left;
+    border-bottom: 2px rgb(179, 171, 171) solid; 
+    float: right;
+    width: 600px;
+    color: rgb(202, 202, 202);
+    margin-top:10px ;
+    
+ }
+ .yazitur
+ {
+     margin-bottom: -3px;
+ }
+ .bolumler
+ {
+    height: 50px;
+    width: 100px;
+    border-radius: 10px;;
+    background-color: red;
+    border: 3px solid pink;
+    float: left;
+    line-height: 50px;
+    margin-top: 100px;
+    margin-left:50px ;
+ }

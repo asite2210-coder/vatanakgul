@@ -1,0 +1,215 @@
+.menu
+{
+   float: left;
+    background-color: rgb(138, 43, 226);
+    height: 100px;
+    width: 125px;
+    line-height: 100px;
+    color: white;
+
+}
+.menu:hover
+{
+    background-color: rgb(110, 43, 200);
+    transition: 0.5s;
+}
+a
+{
+      text-decoration: none;
+      color: black;
+}
+.divarka
+{
+    background-color:blueviolet;
+    height: 100px; 
+    width: auto;
+
+    
+}
+.reklamresim
+{
+    height: 260px;
+    width: 320px;
+    margin-bottom: 30px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.reklamdiv
+{
+    float: left;
+    width: 350px;
+    height: 1670px;
+    background-color: rgb(36, 36, 36);
+    position: relative;
+
+}
+.reklamdivsag
+{
+    float: right;
+    width: 350px;
+    height: 1670px;
+    background-color: rgb(36, 36, 36);
+    position: relative;
+
+    
+}
+.reklamresim:hover
+{
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px rgb(100, 99, 99);
+}
+.reklamresimsag
+{
+    height: 260px;
+    width: 320px;
+    margin-bottom: 30px;
+    float: right;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.reklamresimsag:hover
+{
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px rgb(100, 99, 99);
+}
+
+
+
+
+
+.kitapbilgi
+{
+    border: 2px  rgb(36, 36, 36) solid;
+    height:500px;
+    width:1400px ;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    background-color: rgb(36, 36, 36);
+    border-radius: 30px;
+}
+
+.konum{
+    text-align: center;
+    border-bottom: 2px rgb(179, 171, 171) solid; 
+    float: right;
+    width: 1400px;
+    color: rgb(202, 202, 202);
+    margin-top:10px ;
+    
+ }
+ .yazitur
+ {
+     margin-bottom: -3px;
+ }
+ .sayfadiv
+{
+    height: 30px;
+    width: 30px;
+    border: 1px solid darkgray;
+    color: darkgray;
+    display: inline-block;
+   margin-top: 50px;
+    margin-left: 20px;;
+    margin-bottom: 30px;
+    line-height: 30px;
+    
+}
+.orta {
+    display: flex;
+    justify-content: center;
+}
+.kitapçerçeve1{
+  
+    height: 330px;
+    width: 250px;
+    background-color: rgba(20, 20, 13, 0.719);
+    text-align: center ;
+    border-radius: 25px;
+    margin-left: 70px;
+    margin-top: 10px;
+   float: left;
+   font-style: initial;
+   padding-bottom: 30px;
+   
+}
+.kitapiçiçerçeve1{
+    background-color: rgba(34, 32, 28, 0.788);
+    border: 2px solid rgb(29, 16, 16);
+    border-radius: 25px;
+    width: 120px;
+    height: 40px;
+    line-height: 5px;
+    text-align: center;
+    display: inline-block;
+    color: rgb(130, 75, 202);
+    
+}
+.kitaplarimg1{
+
+    
+    margin: 25px;
+    display: inline-block;
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+}
+.sepet {
+    margin-left: 10px;
+    display: inline-block;
+    width: 180px;
+    height: 40px;
+    background-color: green;
+    line-height: 40px;
+    border-radius: 10px;
+    margin-top: 8px;
+    margin-right: 10px;
+    color: white;
+    text-align: center;
+    font-weight: 600;
+}
+
+.sepet:hover
+{
+    background-color:rgb(1, 92, 1);
+    transition: 0.5s;
+}
+
+.toast {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: #2ecc71;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 10px;
+    opacity: 0;
+    transform: translateY(20px);
+    pointer-events: none;
+}
+
+.toast:target {
+    animation: toast 3s forwards;
+}
+
+@keyframes toast {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    15% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+    85% {
+        opacity: 1;
+    }
+    100% {
+        opacity: 0;
+    }
+}
+.yazı111{
+    margin-top: 10px;
+}

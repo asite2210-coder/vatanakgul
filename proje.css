@@ -1,0 +1,192 @@
+.menu
+{
+   float: left;
+    background-color: rgb(138, 43, 226);
+    height: 100px;
+    width: 125px;
+    line-height: 100px;
+    color: white;
+
+}
+.menu:hover
+{
+    background-color: rgb(110, 43, 200);
+    transition: 0.5s;
+}
+a
+{
+      text-decoration: none;
+      color: black;
+}
+.divarka
+{
+    background-color:blueviolet;
+    height: 100px; 
+    width: auto;
+
+    
+}
+.reklamresim
+{
+    height: 260px;
+    width: 320px;
+    margin-bottom: 30px;
+    margin-left: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.reklamdiv
+{
+    float: left;
+    width: 350px;
+    height: 1670px;
+    background-color: rgb(36, 36, 36);
+    position: relative;
+
+}
+.reklamdivsag
+{
+    float: right;
+    width: 350px;
+    height: 1670px;
+    background-color: rgb(36, 36, 36);
+    position: relative;
+
+    
+}
+.reklamresim:hover
+{
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px rgb(100, 99, 99);
+}
+.reklamresimsag
+{
+    height: 260px;
+    width: 320px;
+    margin-bottom: 30px;
+    float: right;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.reklamresimsag:hover
+{
+    transition: 0.5s;
+    box-shadow: 0px 0px 20px rgb(100, 99, 99);
+}
+.yenigelen
+{
+    border: 2px  rgb(36, 36, 36) solid;
+    height: 300px;
+    width:950px ;
+    display: inline-block;
+    margin-top: 10px;
+}
+.yenigelenyazi
+{
+    color: white;
+    float: left;
+    height: 20px;
+    margin-left: 30px;
+}
+.KİTAPLAR{
+    border: 2px  rgb(36, 36, 36) solid;
+    height: 800px;
+    width:950px ;
+    display: inline-block;
+    margin-top: 10px;
+
+}
+
+.konum{
+    text-align: left;
+    border-bottom: 2px rgb(36, 36, 36) solid; 
+    display: inline-block;
+    width: 950px;
+    color: rgb(202, 202, 202);
+    margin-top:50px ;
+    
+ }
+ .yazitur
+ {
+     margin-bottom: -3px;
+ }
+ .kitaplarimg{
+
+    display: inline-block;
+    width: 150px;
+    height: 200px;
+    border-radius: 10px;
+    margin-top: 13px;
+}
+.kitapçerçeve{
+  
+    height: 225px;
+    width: 180px;
+    background-color: rgb(39, 38, 36);
+    text-align: center ;
+    border-radius: 25px;
+    margin-left: 50px;
+    margin-top: 35px;
+   float: left;
+   font-style: initial;
+
+   
+}
+.kitapiçiçerçeve{
+    background-color: rgb(39, 38, 36);
+    border: 2px solid rgb(29, 16, 16);
+    border-radius: 25px;
+    width: 120px;
+    height: 40px;
+    line-height: 5px;
+    text-align: center;
+    display: inline-block;
+    color: rgb(130, 75, 202);
+    
+}
+.kitaplarimg1{
+
+    
+    margin: 25px;
+    display: inline-block;
+    width: 200px;
+    height: 250px;
+    border-radius: 10px;
+}
+.kitapçerçeve1{
+  
+    height: 330px;
+    width: 250px;
+    background-color: rgb(39, 38, 36);
+    text-align: center ;
+    border-radius: 25px;
+    margin-left: 50px;
+    margin-top: 25px;
+   float: left;
+   font-style: initial;
+   padding-bottom: 30px;
+   
+}
+.kitapiçiçerçeve1{
+    background-color: rgb(39, 38, 36);
+    border: 2px solid rgb(29, 16, 16);
+    border-radius: 25px;
+    width: 120px;
+    height: 40px;
+    line-height: 5px;
+    text-align: center;
+    display: inline-block;
+    color: rgb(130, 75, 202);
+    
+}
+.yenigelen2
+{
+    border: 2px  rgb(36, 36, 36) solid;
+    height: 180px;
+    width:950px ;
+    display: inline-block;
+    margin-top: 10px;
+    margin-bottom: 40px;
+    
+}
